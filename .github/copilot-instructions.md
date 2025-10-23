@@ -5,7 +5,7 @@ This is a Python project for processing Excel files with multiple sheets. The pr
 ## Project Structure
 - Main processing script with Excel handling
 - Dependencies: pandas, openpyxl
-- Pattern validation for ###/### format
+- Pattern validation for ward number format (digits/digits)
 - Progress display and error handling
 
 ## Key Features
